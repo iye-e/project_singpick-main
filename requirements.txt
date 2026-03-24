@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+pymysql
+pycryptodome
+passlib
+bcrypt
+librosa
+numpy
+scipy
+soundfile
+bcrypt==4.3.0
+passlib==1.7.4
